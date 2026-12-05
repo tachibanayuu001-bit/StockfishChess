@@ -17,7 +17,7 @@ jobs:
 
       - name: Extract source
         working-directory: .
-        run: unzip -o StockfishChess-v1.3.0-source.zip
+        run: unzip -o StockfishChess-v1.3.1-source.zip
 
       - uses: actions/setup-java@v4
         with:
